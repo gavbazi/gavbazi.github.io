@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هنر گاوبازی | دانلود کتابخوان برای اندروید</title>
+<meta name="description" content="هنر مواجهه با آدم‌های سمی را در ۶۸ فصل بخوانید. دانلود کتابخوان آفلاین هنر گاوبازی برای اندروید، ۹۹ صفحهٔ رایگان و راهنمای تصویری نصب و اشتراک.">
+<meta name="theme-color" content="#40111e"><link rel="icon" href="chess.png">
+<link rel="canonical" href="https://gavbazi.github.io/">
+<link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:V;src:url(font.woff2);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}body{--paper:#fbf6ed;--ink:#381d24;--accent:#852638;--rule:#ddcdbc;--muted:#715958;margin:0;background:var(--paper);color:var(--ink);font:16px/1.95 V,Tahoma,sans-serif}
+body.dark{--paper:#21191c;--ink:#fff5e4;--accent:#ffcf91;--rule:#564045;--muted:#e0cbbb}
+a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer}button{border:none;background:none;padding:0}
+svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1120px,90%);margin:auto}header{color:#fff8ea;background:radial-gradient(ellipse at 23% 60%,#902e3e 0,transparent 58%),linear-gradient(125deg,#5b1727,#310e19);overflow:hidden}
+nav,.brand,.links,.actions,.btn,.label,footer,.scan{display:flex;align-items:center;gap:14px}
+nav,footer{justify-content:space-between}nav{height:88px;border-bottom:1px solid #fff2}.brand{font-size:20px;font-weight:800}.brand img{width:49px;border-radius:14px}
+.links{gap:34px;font-size:15px}.links a:hover,footer a:hover{color:#ffcb83}#theme{width:48px;height:48px;border-radius:50%;border:1px solid #fff4;display:grid;place-items:center}
+.hero{display:grid;grid-template-columns:52% 48%;align-items:center;padding:64px 0 78px}
+.label{color:#ffda99;font-weight:600;gap:10px}.label:before{content:"";width:34px;height:1px;background:currentColor}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(54px,6.1vw,86px);font-weight:950;line-height:1.5;letter-spacing:-2px;margin:9px 0 0}
+.sub{font-size:clamp(22px,2.1vw,30px);color:#ffda99;font-weight:600}
+.copy{max-width:455px;color:#f6ddd7;font-size:18px;margin:20px 0 28px}.copy b{color:#ffdc9e;white-space:nowrap}
+.btn{justify-content:center;min-height:56px;padding:10px 22px;gap:10px;font-weight:750;border-radius:14px;border:1px solid #fff6}
+.primary{background:#ffcf86;color:#421323;border-color:transparent}.btn:hover,#theme:hover{box-shadow:0 0 0 3px #ffd78b55}
+small{font-size:14px;color:#ecd1c7;display:block;margin-top:16px}
+.art{position:relative;display:block;width:94%;aspect-ratio:1.04;margin:auto;isolation:isolate}
+.art:before,.art:after{content:"";position:absolute;inset:1% 3%;border:1px solid #ffdc9538;border-radius:50%;z-index:-1}
+.art:after{inset:-8% -6%}
+.phone{position:absolute;background:url(preview.png) 1.1% center/204% auto no-repeat #eee4da;width:46%;aspect-ratio:.49;border:6px solid #22181a;box-shadow:0 0 0 2px #c09976,0 24px 36px #16030b7a;border-radius:9% / 4.5%;left:4%;top:0;transform:rotate(-6deg);overflow:hidden}
+.front{background-position:98.9% center;left:48%;top:6%;transform:rotate(5deg)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);padding:38px 0;border-bottom:1px solid var(--rule);gap:22px}
+.feature{display:flex;gap:16px;align-items:center}.icon{display:grid;place-items:center;width:52px;height:52px;border-radius:17px;color:var(--accent);background:#c085481c;flex:none}.icon svg{width:27px;height:27px}
+.feature p,.videos span,.faq p,.scan p{font-size:15px;color:var(--muted)}
+h3{font-size:18px}h2{font-size:30px;font-weight:850}section{padding:54px 0}.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.videos button{text-align:right}.poster{position:relative;display:grid;place-items:center;overflow:hidden;border-radius:18px;aspect-ratio:1.65;background:#38141c;margin-bottom:12px}
+.poster img{position:absolute;width:100%;height:100%;object-fit:contain}.poster:after{position:absolute;inset:0;content:"";background:#21051030}
+.poster i{z-index:1;display:grid;place-items:center;border-radius:50%;width:54px;height:54px;background:#fff9ed;color:#6b2031}.videos button:hover i{background:#ffd085}
+.videos b{display:block;font-size:19px}.faq{display:grid;grid-template-columns:33% 1fr;border-top:1px solid var(--rule);gap:25px}
+details{border-bottom:1px solid var(--rule)}summary{cursor:pointer;list-style:none;padding:17px 0;font-weight:700;display:flex;justify-content:space-between;gap:10px}
+summary:after{content:"+";color:var(--accent);font-size:22px;line-height:1.4}details[open] summary:after{content:"−"}.faq p,code{padding-bottom:18px}code{display:block;direction:ltr;overflow-wrap:anywhere;font-size:14px;white-space:normal}
+.scan{margin-top:24px}.scan img{width:98px;background:white;border-radius:10px}.scan p{padding:0}
+footer{padding:23px 5%;background:#39121e;color:#ffe9cd;flex-wrap:wrap}
+dialog{background:#1b1215;color:white;border:0;border-radius:18px;padding:0;max-width:94vw;max-height:94dvh}dialog::backdrop{background:#15090ddf}
+dialog img,video{max-width:93vw;max-height:78dvh;display:block;margin:auto}video{width:min(900px,93vw);height:74dvh}dialog button{height:50px;padding:0 18px}
+@media(max-width:980px){.hero{grid-template-columns:54% 46%}.btn{padding:9px 14px;font-size:15px}.feature{flex-direction:column;text-align:center}.links{gap:18px}.faq{grid-template-columns:31% minmax(0,1fr)}}
+@media(max-width:780px){nav{height:73px}.links a{display:none}.brand{font-size:17px}.brand img{width:42px}.hero{grid-template-columns:1fr;text-align:center;padding:36px 0 55px}.copy{font-size:16px;margin:13px auto 20px}.label,.actions{justify-content:center}.label:after{content:"";width:34px;height:1px;background:currentColor}.art{width:min(88%,410px);margin-top:42px}.phone{border-width:4px}.features,.videos,.faq{grid-template-columns:1fr}.feature{flex-direction:row;text-align:right}.videos{max-width:480px;margin:20px auto 0}.scan{display:none}section{padding:34px 0}h2{font-size:25px}.faq{gap:6px}.actions{gap:9px}.btn{font-size:14px;padding:9px 12px;gap:7px;min-height:50px}small{font-size:13px}.faq>*{min-width:0}footer{justify-content:center}}
+@media(max-width:390px){.actions{flex-direction:column}.btn{width:100%}h1{font-size:46px}.sub{font-size:19px}}
+</style></head>
+<body>
+<header id="top"><div class="wrap">
+<nav><a class="brand" href="#top"><img alt="" src="chess.png">هنر گاوبازی</a>
+<div class="links"><a href="#features">امکانات کتابخوان</a><a href="#videos">ویدیوها</a><a href="#faq">پرسش‌های متداول</a><a href="mailto:3pi@live.com">تماس با نویسنده</a>
+<button id="theme" aria-label="حالت تاریک" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg></button></div></nav>
+<div class="hero"><div>
+<div class="label">کتابخوان اندروید</div>
+<h1>هنر گاوبازی</h1><p class="sub">هنر مواجهه با آدم‌های سمی</p>
+<p class="copy">در ۶۸ فصل با رفتارهای سمی و راه‌های برخورد با آن‌ها آشنا شوید. <b>۹۹ صفحهٔ اول را رایگان بخوانید.</b></p>
+<div class="actions"><a class="btn primary" id="apk" href="https://github.com/gavbazi/gavbazi.github.io/releases/download/v1.4.0/AGB-reader-v1.4.apk" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>دانلود برای اندروید</a>
+<button class="btn" data-film="guide"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8v8l6-4Z"/></svg>آموزش استفاده</button></div>
+<small>نسخهٔ ۱٫۴٫۰　·　۵۸٫۲ مگابایت　·　اندروید ۹ به بالا</small>
+</div><button class="art" aria-label="بزرگ‌نمایی پیش‌نمایش کتابخوان"><span class="phone"></span><span class="phone front"></span></button></div></div></header>
+<main class="wrap">
+<div class="features" id="features">
+<div class="feature"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg></div><div><h3>مطالعهٔ آفلاین</h3><p>با صفحه‌آرایی اصلی کتاب</p></div></div>
+<div class="feature"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></div><div><h3>جست‌وجوی فارسی</h3><p>رفتن مستقیم به صفحهٔ نتیجه</p></div></div>
+<div class="feature"><div class="icon"><svg viewBox="0 0 24 24"><path d="M5 5q0-2 2-2h10q2 0 2 2v16l-7-5-7 5Z"/></svg></div><div><h3>نشانک و ادامهٔ مطالعه</h3><p>بازگشت به آخرین صفحهٔ خوانده‌شده</p></div></div>
+</div>
+<section id="videos"><h2>آشنایی با کتاب و کتابخوان</h2><div class="videos">
+<button data-film="intro"><span class="poster"><img src="intro.jpg" alt="" loading="lazy"><i><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8Z"/></svg></i></span><b>معرفی کتاب</b><span>۱۵ ثانیه</span></button>
+<button data-film="reel"><span class="poster"><img src="reel.jpg" alt="" loading="lazy"><i><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8Z"/></svg></i></span><b>نگاهی به هنر گاوبازی</b><span>۲۶ ثانیه</span></button>
+<button data-film="guide"><span class="poster"><img src="guide.jpg" alt="" loading="lazy"><i><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8Z"/></svg></i></span><b>راهنمای مطالعه و فعال‌سازی</b><span>۲ دقیقه و ۴۶ ثانیه · بدون صدا</span></button>
+</div></section>
+<section class="faq" id="faq"><div><h2>پرسش‌های متداول</h2><div class="scan"><img src="qr.svg" alt="کد QR سایت"><p>برای باز کردن صفحهٔ دانلود<br>با گوشی اسکن کنید.</p></div></div>
+<div>
+<details open><summary>کدام صفحات رایگان‌اند؟</summary><p>صفحه‌های ۱ تا ۹۹ را بدون خرید اشتراک بخوانید. برای مطالعه از صفحهٔ ۱۰۰ تا پایان کتاب در صفحهٔ ۴٬۶۷۶، اشتراک ۳۰ روزه لازم است.</p></details>
+<details><summary>چطور کتابخوان را نصب یا به‌روز کنم؟</summary><p>فایل APK را از همین صفحه دریافت و باز کنید. ممکن است اندروید برای نصب از مرورگر اجازه بخواهد. اگر برنامه را دارید، بدون حذف نسخهٔ قبلی «به‌روزرسانی» را بزنید. اگر نصب مسدود شد، حفاظت امنیتی گوشی را خاموش نکنید و با نویسنده تماس بگیرید.</p></details>
+<details><summary>چطور اشتراک ۳۰ روزه را فعال کنم؟</summary><p>در «خرید و فعال‌سازی» ایمیلتان را وارد کنید و درخواست آماده را برای نویسنده بفرستید. پس از هماهنگی و تأیید پرداخت، کد دریافتی را در همان نصب با همان ایمیل وارد کنید. ۳۰ روز از اولین فعال‌سازی موفق حساب می‌شود. پیش از حذف برنامه یا تعویض گوشی با نویسنده تماس بگیرید.</p></details>
+<details><summary>چطور ورق بزنم و متن را بزرگ کنم؟</summary><p>برای صفحهٔ بعد به راست و برای صفحهٔ قبل به چپ بکشید. با دو انگشت صفحه را بزرگ کنید. در حالت بزرگ‌نمایی، کشیدن انگشت فقط نمای همان صفحه را جابه‌جا می‌کند.</p></details>
+<details><summary>برای مطالعه به اینترنت نیاز دارم؟</summary><p>مطالعه آفلاین است و حساب آنلاین نمی‌خواهد. برای ارسال درخواست خرید و دریافت کد به ایمیل دسترسی داشته باشید. این صفحه فرم دریافت اطلاعات ندارد و ویدیوها پس از انتخاب شما بارگیری می‌شوند.</p></details>
+<details><summary>در نسخهٔ ۱٫۴ چه تغییراتی ایجاد شده؟</summary><p>صفحهٔ اصلی و ابزارهای مطالعه بازطراحی شده‌اند. راهنمای ورق زدن در حالت تمام‌صفحه نمایش داده می‌شود و شمارهٔ نسخه از نام برنامه روی گوشی حذف شده است.</p></details>
+<details><summary>شناسهٔ بررسی فایل نصب (SHA-256)</summary><code>ff638d1b053169ffd696b852a2d74bf60efda92e61d65cadce87f64aad3e6b23</code></details></div></section>
+</main><footer><a href="mailto:3pi@live.com">ارتباط با نویسنده　<bdi>3pi@live.com</bdi></a><a href="#top">بازگشت به بالا ↑</a></footer>
+<dialog aria-label="نمایش رسانه"><button autofocus>بستن ×</button><div></div></dialog>
+<script>
+const modal=document.querySelector('dialog'),box=modal.querySelector('div'),theme=document.querySelector('#theme');
+function setDark(d){document.body.classList.toggle('dark',d);theme.setAttribute('aria-pressed',String(d))}
+theme.onclick=()=>{setDark(!document.body.classList.contains('dark'));try{localStorage.dark=theme.getAttribute('aria-pressed')}catch{}};
+try{setDark(localStorage.dark==='true')}catch{}
+if(['','localhost','127.0.0.1'].includes(location.hostname))document.querySelector('#apk').href='../release/AGB-reader-v1.4.apk';
+document.querySelectorAll('[data-film]').forEach(b=>b.onclick=()=>{
+ const v=document.createElement('video');v.controls=true;v.playsInline=true;v.src=b.dataset.film+'.mp4';box.replaceChildren(v);modal.showModal();v.play().catch(()=>{});
+});
+document.querySelector('.art').onclick=()=>{const p=new Image();p.src='preview.png';p.alt='پیش‌نمایش طراحی صفحهٔ اصلی و محیط مطالعه';box.replaceChildren(p);modal.showModal()};
+modal.querySelector('button').onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+modal.onclose=()=>{box.querySelector('video')?.pause();box.replaceChildren()};
+</script></body></html>
